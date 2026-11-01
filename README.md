@@ -2,7 +2,24 @@
 
 # Example Backend (example-backend)
 
-Laravel 9 skeleton API project to use with a Quasar/Nuxt.js or any other Vue related app.
+## Stack (updated 2026-11)
+
+| Component | Version |
+| --- | --- |
+| PHP | 8.5 |
+| Laravel | 13.39.0 |
+| Laravel Fortify | 1.41.0 |
+| Laravel Sanctum | 4.3.3 |
+| Laravel Tinker | 3.0.2 |
+| Database | SQLite (file: database/database.sqlite) |
+| Carbon | 3.15.1 |
+| Guzzle | 7.16.1 |
+
+Upgraded from Laravel 9 to the Laravel 13 skeleton
+(bootstrap/app.php, framework built-in middleware and providers).
+Login round-trip verified against the SQLite store.
+
+Laravel 13 skeleton API project to use with a Quasar/Nuxt.js or any other Vue related app.
 It should also work with React related apps too.
 
 The project uses:
