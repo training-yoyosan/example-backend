@@ -7,13 +7,13 @@
 | Component | Version |
 | --- | --- |
 | PHP | 8.5 |
-| Laravel | 13.39.0 |
-| Laravel Fortify | 1.41.0 |
-| Laravel Sanctum | 4.3.3 |
-| Laravel Tinker | 3.0.2 |
+| Laravel | 13.44.1 |
+| Laravel Fortify | 1.44.0 |
+| Laravel Sanctum | 4.5.0 |
+| Laravel Tinker | 3.2.0 |
 | Database | SQLite (file: database/database.sqlite) |
 | Carbon | 3.15.1 |
-| Guzzle | 7.16.1 |
+| Guzzle | 7.17.0 |
 
 Upgraded from Laravel 9 to the Laravel 13 skeleton
 (bootstrap/app.php, framework built-in middleware and providers).
