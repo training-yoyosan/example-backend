@@ -20,6 +20,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->statefulApi();
         $middleware->redirectGuestsTo('/');
+        $middleware->alias(['guest' => \App\Http\Middleware\RedirectIfAuthenticated::class]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //
